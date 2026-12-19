@@ -66,6 +66,7 @@ Please note that pirating will not be supported, as many books are available for
 - [InfoSec Live](https://www.youtube.com/c/infoseclive) Everything cybersecurity related from tutorials to interviews.
 - [The PC Security Channel](https://www.youtube.com/channel/UCKGe7fZ_S788Jaspxg-_5Sg) Windows security, malware news, and tutorials.
 - [David Bombal](https://www.youtube.com/channel/UCP7WmQ_U4GB3K51Od9QvM0w) Everything cybersecurity related.
+- [CSN CyberSecurity News](https://www.youtube.com/@CyberSecurityNewsNetwork/live) - Live 24/7 cybersecurity news: outages, breaches, ransomware claims, CVEs and CISA alerts.
 #### Tech Reviewers/PC Building/Consumer Tech
 - [Barnacules Nerdgasm](https://www.youtube.com/channel/UC1MwJy1R0nGQkXxRD9p-zTQ) Tech reviewer, hardware tutorials.
 - [Linus Tech Tips](https://www.youtube.com/user/LinusTechTips) Hardware tutorials, tech reviewer, PC building.
